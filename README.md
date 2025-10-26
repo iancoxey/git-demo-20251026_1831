@@ -1,3 +1,3 @@
-# My Simple Project
+# My Demo Project
 
-This is my test repository.
+This is a test repository created with Ruby.
